@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WaterWise - Smart Water Usage & Reminder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>💧 WaterWise - Smart Water Usage & Reminder</h1>
+  </header>
+
+  <div class="container">
+    <!-- Registration Section -->
+    <section id="registration">
+      <h2>📱 User Registration</h2>
+      <input type="text" id="mobileNumber" placeholder="Enter Mobile Number" />
+      <input type="text" id="meterSerial" placeholder="Enter Water Meter Serial Number" />
+      <button id="registerBtn">Register</button>
+    </section>
+
+    <!-- Reminder Section -->
+    <section class="section" id="reminderSection" style="display:none;">
+      <h2>⏰ Set Water Usage Reminder</h2>
+      <select id="reminderLimit">
+        <option value="50">50 L</option>
+        <option value="100">100 L</option>
+        <option value="200">200 L</option>
+      </select>
+      <button id="setReminderBtn">Set Reminder</button>
+      <p id="reminderMsg"></p>
+    </section>
+
+    <!-- Usage Section -->
+    <section class="section" id="usageSection" style="display:none;">
+      <h2>📊 Water Usage Details</h2>
+      <div id="usageInfo">Current Usage: 0 L/min</div>
+      <canvas id="usageChart"></canvas>
+      <div class="alert" id="alertMsg">⚠ Reminder Limit Exceeded!</div>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

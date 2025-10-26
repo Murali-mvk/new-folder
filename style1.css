@@ -1,0 +1,165 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #e8f7ff;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.container {
+  max-width: 700px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #023e8a;
+}
+
+input,
+button,
+select {
+  width: 100%;
+adding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background: #0077b6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0096c7;
+}
+
+canvas {
+  width: 100%;
+  height: 300px;
+  margin-top: 20px;
+}
+
+.alert {
+  color: red;
+  font-weight: bold;
+  display: none;
+  margin-top: 10px;
+}
+
+.section {
+  margin-top: 25px;
+  border-top: 2px solid #90e0ef;
+adding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background: #0077b6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0096c7;
+}
+
+canvas {
+  width: 100%;
+  height: 300px;
+  margin-top: 20px;
+}
+
+.alert {
+  color: red;
+  font-weight: bold;
+  display: none;
+  margin-top: 10px;
+}
+
+.section {
+  margin-top: 25px;
+  border-top: 2px solid #90e0ef;
+adding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background: #0077b6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0096c7;
+}
+
+canvas {
+  width: 100%;
+  height: 300px;
+  margin-top: 20px;
+}
+
+.alert {
+  color: red;
+  font-weight: bold;
+  display: none;
+  margin-top: 10px;
+}
+
+.section {
+  margin-top: 25px;
+  border-top: 2px solid #90e0ef;
+ padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background: #0077b6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0096c7;
+}
+
+canvas {
+  width: 100%;
+  height: 300px;
+  margin-top: 20px;
+}
+
+.alert {
+  color: red;
+  font-weight: bold;
+  display: none;
+  margin-top: 10px;
+}
+
+.section {
+  margin-top: 25px;
+  border-top: 2px solid #90e0ef;
+  padding-top: 15px;
+}
